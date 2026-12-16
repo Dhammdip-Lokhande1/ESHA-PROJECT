@@ -387,5 +387,5 @@ python -m experiments.stats_tests
 
 ## License & Citation
 
-- **License**: Not yet specified.
+- **License**: Not yet specified..
 - **Project Status**: Active open-source engineering & research codebase.
